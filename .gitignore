@@ -34,7 +34,6 @@ flake.lock.bak_*
 # Local dev-aid symlinks into private notes and dotfiles (broken for other clones)
 AGENTS.md
 CLAUDE.md
-jj_cheatsheet.md
 ZIG_RECENT_API_CHANGES.md
 
 # Inter-project LLM messages
